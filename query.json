@@ -1,0 +1,12 @@
+[
+  {
+    "city": "Delhi",
+    "skus": ["SKU-1"],
+    "factors": ["lead_time"]
+  },
+  {
+    "city": "Hyderabad", 
+    "skus": ["SKU-5"],
+    "factors": ["lead_time"]
+  }
+]

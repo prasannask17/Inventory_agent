@@ -1,0 +1,62 @@
+{
+  "timestamp": "2025-09-27T12:28:21.794073",
+  "total_queries_processed": 2,
+  "queries": [
+    {
+      "recommendations": [
+        {
+          "city": "delhi",
+          "sku": "SKU1",
+          "action": "reorder",
+          "qty": 1418,
+          "justification": "Urgent reorder needed: 2.9 days remaining vs 7-day lead time",
+          "evidence": {
+            "avg_daily_sales": 94.6,
+            "days_of_stock": 2.9,
+            "lead_time_days": 7,
+            "current_stock": 275,
+            "safety_buffer_days": 3
+          }
+        }
+      ],
+      "query": {
+        "city": "Delhi",
+        "skus": [
+          "SKU-1"
+        ],
+        "factors": [
+          "lead_time"
+        ]
+      },
+      "query_number": 1
+    },
+    {
+      "recommendations": [
+        {
+          "city": "hyderabad",
+          "sku": "SKU5",
+          "action": "hold",
+          "qty": 0,
+          "justification": "Overstocked: 18.4 days vs 6-day threshold (Growing demand: +24%)",
+          "evidence": {
+            "avg_daily_sales": 17.2,
+            "days_of_stock": 18.4,
+            "lead_time_days": 7,
+            "current_stock": 317,
+            "safety_buffer_days": 3
+          }
+        }
+      ],
+      "query": {
+        "city": "Hyderabad",
+        "skus": [
+          "SKU-5"
+        ],
+        "factors": [
+          "lead_time"
+        ]
+      },
+      "query_number": 2
+    }
+  ]
+}
